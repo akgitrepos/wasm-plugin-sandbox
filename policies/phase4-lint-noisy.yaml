@@ -1,0 +1,22 @@
+plugin_id: lint-noisy
+version: v1
+cpu:
+  max_instructions: 1000000
+  max_wall_ms: 20000
+memory:
+  max_bytes: 314572800
+runtime:
+  entrypoint: _start
+fs:
+  allowed_read_paths: []
+  allowed_write_paths: []
+  max_bytes_read: 4096
+  max_bytes_written: 4096
+network:
+  allow_dns: false
+  allowed_hosts:
+    - api.example.com
+  allowed_ports: []
+  max_connections: 1
+  max_bytes_egress: 0
+  max_bytes_ingress: 0

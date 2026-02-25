@@ -1,0 +1,9 @@
+plugin_id: demo
+version: v1
+cpu:
+  max_instructions: 5000000
+  max_wall_ms: 200
+memory:
+  max_bytes: 16777216
+runtime:
+  entrypoint: _start

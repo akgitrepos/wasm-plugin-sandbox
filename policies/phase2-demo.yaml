@@ -1,0 +1,26 @@
+plugin_id: demo-phase2
+version: v2
+cpu:
+  max_instructions: 5000000
+  max_wall_ms: 500
+memory:
+  max_bytes: 16777216
+runtime:
+  entrypoint: _start
+fs:
+  allowed_read_paths:
+    - /safe
+  allowed_write_paths:
+    - /tmp/plugin
+  max_bytes_read: 64
+  max_bytes_written: 64
+network:
+  allow_dns: false
+  allowed_hosts:
+    - api.example.com
+    - '*.trusted.example'
+  allowed_ports:
+    - 443
+  max_connections: 2
+  max_bytes_egress: 16
+  max_bytes_ingress: 0
